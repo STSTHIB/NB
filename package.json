@@ -1,0 +1,12 @@
+{
+  "name": "aterbot-afk",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "aterbot": "^2.2.1"
+  }
+}
+
