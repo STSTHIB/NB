@@ -1,0 +1,9 @@
+{
+  "ip": "kunshu4678.aternos.me",
+  "port": 51527,
+  "name": "AFK-BOT",
+  "webserverport": 8080,
+  "auto-reconnect": true,
+  "login-enabled": false
+}
+
