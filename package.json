@@ -1,12 +1,12 @@
 {
-  "name": "aterbot-afk",
+  "name": "aternos-afk-bot",
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
     "start": "node index.js"
   },
   "dependencies": {
-    "aterbot": "^2.2.1"
+    "mineflayer": "^4.20.0"
   }
 }
 
